@@ -1,0 +1,81 @@
+[
+  {
+    "words": [
+      "The Internet",
+      "Government (linguistics)",
+      "Digital divide",
+      "Subsidy",
+      "Rural area",
+      "Economic growth",
+      "Context (archaeology)",
+      "Population",
+      "Revenue",
+      "Monopoly",
+      "Incentive",
+      "Investment (military)",
+      "Metropolitan area",
+      "Public relations",
+      "Bridging (networking)"
+    ],
+    "n_docs_total": 94,
+    "density": 0.9428571428571428,
+    "centrality": 98
+  },
+  {
+    "words": [
+      "Universal design",
+      "Software deployment",
+      "Mobile broadband",
+      "Commission",
+      "European union",
+      "Engineering",
+      "Wireless broadband",
+      "Finance",
+      "Telecommunications service",
+      "Scope (computer science)",
+      "Wireless",
+      "Developing country",
+      "Spectrum management",
+      "Marketing"
+    ],
+    "n_docs_total": 52,
+    "density": 0.4065934065934066,
+    "centrality": 64
+  },
+  {
+    "words": [
+      "Obligation",
+      "Political science",
+      "Competition (biology)",
+      "Economics",
+      "Politics",
+      "Public service",
+      "Public administration",
+      "Liberalization",
+      "Law and economics",
+      "Industrial organization",
+      "Common value auction",
+      "Law"
+    ],
+    "n_docs_total": 41,
+    "density": 0.3939393939393939,
+    "centrality": 42
+  },
+  {
+    "words": [
+      "Broadband networks",
+      "Computer science",
+      "Geography",
+      "Rural development",
+      "Satellite",
+      "Access network",
+      "Remote sensing",
+      "Environmental planning",
+      "Communications satellite",
+      "Latin Americans"
+    ],
+    "n_docs_total": 52,
+    "density": 0.7777777777777778,
+    "centrality": 64
+  }
+]

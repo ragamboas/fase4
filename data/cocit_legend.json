@@ -1,0 +1,224 @@
+[
+  {
+    "id": 1,
+    "titulo": "The economic impact of broadband on growth: A simultaneous approach",
+    "anio": 2009,
+    "co_citaciones": "7/40"
+  },
+  {
+    "id": 2,
+    "titulo": "The broadband digital divide and the economic benefits of mobile broadband for rural areas",
+    "anio": 2013,
+    "co_citaciones": "6/40"
+  },
+  {
+    "id": 3,
+    "titulo": "Relation between base station characteristics and cost structure in cellular systems",
+    "anio": 2005,
+    "co_citaciones": "4/40"
+  },
+  {
+    "id": 4,
+    "titulo": "Who's Superconnected and Who's Not? Investment in the UK's Information and Communication Technologies (ICT) Infrastructure",
+    "anio": 2015,
+    "co_citaciones": "4/40"
+  },
+  {
+    "id": 5,
+    "titulo": "Broadband Internet's Value for Rural America",
+    "anio": 2009,
+    "co_citaciones": "4/40"
+  },
+  {
+    "id": 6,
+    "titulo": "Comparative techno-economic evaluation of LTE fixed wireless access, FTTdp G.fast and FTTC VDSL network deployment for providing 30 Mbps broadband services in rural areas",
+    "anio": 2019,
+    "co_citaciones": "4/40"
+  },
+  {
+    "id": 7,
+    "titulo": "Universal Service and Entry: The Role of Uniform Pricing and Coverage Constraints",
+    "anio": 2002,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 8,
+    "titulo": "Broadband Infrastructure and Economic Growth",
+    "anio": 2011,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 9,
+    "titulo": "The role of government in broadband access",
+    "anio": 2007,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 10,
+    "titulo": "A Cost Modeling of High-capacity LTE-advanced and IEEE 802.11ac based Heterogeneous Networks, Deployed in the 700MHz, 2.6GHz and 5GHz Bands",
+    "anio": 2014,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 11,
+    "titulo": "Broadband universal service: A future path for Europe?",
+    "anio": 2009,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 12,
+    "titulo": "Universal service in an IP-enabled NGN environment",
+    "anio": 2007,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 13,
+    "titulo": "A methodology for measuring the costs of universal service obligations",
+    "anio": 2000,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 14,
+    "titulo": "The Impact of Mobile Phone Coverage Expansion on Market Participation: Panel Data Evidence from Uganda",
+    "anio": 2009,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 15,
+    "titulo": "On the role of infrastructure sharing for mobile network operators in emerging markets",
+    "anio": 2011,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 16,
+    "titulo": "Techno-economic analysis of femtocell deployment in long-term evolution networks",
+    "anio": 2012,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 17,
+    "titulo": "A comparative study of deployment options, capacity and cost structure for macrocellular and femtocell networks",
+    "anio": 2010,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 18,
+    "titulo": "The Economics of Universal Service: Theory",
+    "anio": 1998,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 19,
+    "titulo": "An Econometric Analysis of Telecom Competition, Privatization, and Regulation in Africa and Latin America",
+    "anio": 2001,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 20,
+    "titulo": "Broadband's contribution to economic growth in rural areas: Moving towards a causal relationship",
+    "anio": 2014,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 21,
+    "titulo": "LTE techno-economic assessment: The case of rural areas in Spain",
+    "anio": 2015,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 22,
+    "titulo": "Future demand for infrastructure services",
+    "anio": 2016,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 23,
+    "titulo": "40 years on: An account of innovation in the regulation of UK telecommunications, in 3½ chapters",
+    "anio": 2016,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 24,
+    "titulo": "Low-cost sustainable wireless Internet service for rural areas",
+    "anio": 2016,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 25,
+    "titulo": "Assessment of spectrum value: The case of a second digital dividend in Europe",
+    "anio": 2017,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 26,
+    "titulo": "Techno-economic analysis and prediction for the deployment of 5G mobile network",
+    "anio": 2017,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 27,
+    "titulo": "The strategic national infrastructure assessment of digital communications",
+    "anio": 2018,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 28,
+    "titulo": "The cost, coverage and rollout implications of 5G infrastructure in Britain",
+    "anio": 2017,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 29,
+    "titulo": "An unsung success story: A forty-year retrospective on U.S. communications policy",
+    "anio": 2017,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 30,
+    "titulo": "Improving Liquidity in Secondary Spectrum Markets: Virtualizing Spectrum for Fungibility",
+    "anio": 2019,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 31,
+    "titulo": "An Open-Source Techno-Economic Assessment Framework for 5G Deployment",
+    "anio": 2019,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 32,
+    "titulo": "Radio Resource Sharing and Edge Caching with Latency Constraint for Local 5G Operator: Geometric Programming Meets... (title truncated by source quote-limit)",
+    "anio": 2019,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 33,
+    "titulo": "The importance of spatio-temporal infrastructure assessment: Evidence for 5G from the Oxford–Cambridge Arc",
+    "anio": 2020,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 34,
+    "titulo": "Assessing fifteen years of State Aid for broadband in the European Union: A quantitative analysis",
+    "anio": 2020,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 35,
+    "titulo": "Small rural operators techno-economic analysis to bring mobile services to isolated communities: The case of Peru Amazon (title truncated by source quote-limit)",
+    "anio": 2020,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 36,
+    "titulo": "Revisiting Wireless Internet Connectivity: 5G vs Wi-Fi 6",
+    "anio": 2021,
+    "co_citaciones": "3/40"
+  },
+  {
+    "id": 37,
+    "titulo": "Telecommunications Infrastructure and Economic Development: A Simultaneous Approach",
+    "anio": 2001,
+    "co_citaciones": "3/40"
+  }
+]
